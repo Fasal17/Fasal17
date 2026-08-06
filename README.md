@@ -2,7 +2,7 @@
 
 # Hi, I'm Muhammed Fasal
 
-### Cybersecurity Researcher | Penetration Testing | VAPT | Web Application Security | Bug Bounty
+### Cybersecurity Researcher | Penetration Testing | VAPT | Web Application Security
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B8D4&center=true&vCenter=true&width=720&lines=Cybersecurity+Researcher;Penetration+Testing+%26+VAPT;Web+Application+Security;Bug+Bounty+%26+Vulnerability+Research;Python+%26+Bash+Security+Automation" alt="Animated introduction" />
 
@@ -19,7 +19,7 @@
 
 ---
 
-## About me
+## About Me
 
 I am a cybersecurity researcher focused on **web application penetration testing**, **vulnerability assessment and penetration testing (VAPT)**, and **vulnerability research**. I build practical security and automation tools while strengthening my skills through authorized labs, hands-on testing, and bug bounty research.
 
@@ -28,7 +28,45 @@ I am a cybersecurity researcher focused on **web application penetration testing
 - 🛠️ Using tools including Burp Suite, Nmap, Wireshark, WhatWeb, SSLScan, Nikto, and Metasploit
 - 🧪 Committed to responsible, authorized security testing only
 
-## Penetration-testing capabilities
+## Featured Projects
+
+### [WebSafeScan](https://github.com/Fasal17/WebSafeScan)
+
+Automated web-security assessment tool for HTTP security headers, TLS/SSL configuration, cookie controls, and technology fingerprinting.
+
+`Bash` · `cURL` · `OpenSSL` · `WhatWeb` · `SSLScan`
+
+### [AegisPTF](https://github.com/Fasal17/AegisPTF)
+
+Penetration-testing framework for organizing authorized security assessment workflows and repeatable reconnaissance tasks.
+
+`Penetration Testing` · `Automation` · `Security Research`
+
+### [ImageForensicX](https://github.com/Fasal17/ImageForensicX)
+
+Digital image-forensics project for analyzing images and surfacing useful forensic information.
+
+`Python` · `Digital Forensics` · `Image Analysis`
+
+### [Browser Workflow Automation](https://github.com/Fasal17/Browser-Workflow-Automation)
+
+Python utility that automates repeatable browser and desktop workflows through window, keyboard, and mouse interaction.
+
+`Python` · `PyAutoGUI` · `PyGetWindow`
+
+## Security Experience
+
+### Cyber Security Researcher Intern
+
+- Performed authorized vulnerability assessment and web-application security testing.
+- Used Burp Suite, Nmap, WhatWeb, and SSLScan to support reconnaissance and security validation.
+- Documented findings with an emphasis on impact, remediation, and responsible disclosure.
+
+## Bug Bounty & Security Research
+
+I conduct authorized vulnerability research and participate in bug bounty programs through [Bugcrowd](https://bugcrowd.com/h/Fasal17). My research focuses on web application security, reconnaissance, and OWASP-aligned testing methods. I do not publish private program details, undisclosed vulnerabilities, or sensitive target information.
+
+## Penetration Testing Capabilities
 
 <div align="center">
 
@@ -41,7 +79,7 @@ I am a cybersecurity researcher focused on **web application penetration testing
 
 </div>
 
-## Tools & automation
+## Tools & Automation
 
 <div align="center">
 
@@ -59,34 +97,6 @@ I am a cybersecurity researcher focused on **web application penetration testing
 
 </div>
 
-## Featured projects
-
-> Replace each `REPOSITORY-SLUG` below with the exact repository name before publishing this README.
-
-### [WebSafeScan](https://github.com/Fasal17/REPOSITORY-SLUG)
-
-Automated web-security assessment tool for HTTP security headers, TLS/SSL configuration, cookie controls, and technology fingerprinting.
-
-`Bash` · `cURL` · `OpenSSL` · `WhatWeb` · `SSLScan`
-
-### [AegisPTF](https://github.com/Fasal17/REPOSITORY-SLUG)
-
-Penetration-testing framework intended to organize authorized security assessment workflows and automate repeatable reconnaissance tasks.
-
-`Penetration Testing` · `Automation` · `Security Research`
-
-### [ImageForensicX](https://github.com/Fasal17/REPOSITORY-SLUG)
-
-Digital image-forensics project for extracting and reviewing useful image metadata and forensic indicators.
-
-`Python` · `Digital Forensics` · `Image Analysis`
-
-### [Browser Workflow Automation](https://github.com/Fasal17/REPOSITORY-SLUG)
-
-Python utility that automates repeatable browser and desktop workflows through window, keyboard, and mouse interaction.
-
-`Python` · `PyAutoGUI` · `PyGetWindow`
-
 ## Certifications
 
 <div align="center">
@@ -98,22 +108,18 @@ Python utility that automates repeatable browser and desktop workflows through w
 
 </div>
 
-## Current focus
+## Current Focus
 
 **Web Application Penetration Testing** · **Vulnerability Research** · **Offensive Security Automation**
 
 I am open to cybersecurity opportunities, security-research collaboration, and authorized penetration-testing projects.
 
-## GitHub activity
+## GitHub Activity
 
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Fasal17&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fasal17&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<br />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Fasal17&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 
 <br />
 
@@ -125,7 +131,7 @@ I am open to cybersecurity opportunities, security-research collaboration, and a
 
 <div align="center">
 
-### Responsible use
+### Responsible Use
 
 All security projects and research shared here are for **authorized testing, educational use, and defensive learning**. Automated results require manual validation.
 
